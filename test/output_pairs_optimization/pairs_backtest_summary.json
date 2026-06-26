@@ -1,0 +1,16 @@
+{
+  "final_value": 11440249.999999959,
+  "total_return": 0.14402499999999585,
+  "max_drawdown": -0.0022297540011799732,
+  "sharpe": 28.766745799026108,
+  "trade_count": 10159,
+  "win_rate": 0.9553105620631952,
+  "total_pnl": 1440249.9999999958,
+  "objective": 20.111254079781204,
+  "entry_threshold": 1.7,
+  "exit_threshold": 1.2,
+  "rolling_window": 90,
+  "max_trade_loss": 20000.0,
+  "daily_max_loss": 50000.0,
+  "spread_multiplier": 10000.0
+}

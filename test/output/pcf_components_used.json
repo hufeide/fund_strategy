@@ -1,0 +1,26 @@
+{
+  "019742": {
+    "name": "24特国",
+    "quantity_hand": 200,
+    "cash_substitution_flag": "允许",
+    "subscription_premium": 0.05,
+    "redemption_discount": 0.0,
+    "substitution_amount": 0.0
+  },
+  "019776": {
+    "name": "25特国",
+    "quantity_hand": 500,
+    "cash_substitution_flag": "允许",
+    "subscription_premium": 0.05,
+    "redemption_discount": 0.0,
+    "substitution_amount": 0.0
+  },
+  "019789": {
+    "name": "25特国",
+    "quantity_hand": 400,
+    "cash_substitution_flag": "允许",
+    "subscription_premium": 0.05,
+    "redemption_discount": 0.0,
+    "substitution_amount": 0.0
+  }
+}
